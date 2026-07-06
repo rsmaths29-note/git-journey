@@ -1,4 +1,5 @@
 import numpy as np
+import numpy.linalg as la
 
 matrix = np.array([
     [22, 34, 56],
@@ -7,3 +8,6 @@ matrix = np.array([
 ])
 
 print(matrix)
+
+determinant = la.det(matrix)
+print(determinant)
